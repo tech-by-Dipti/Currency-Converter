@@ -1,0 +1,163 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f4e4ba, #e4d7ba);
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px 20px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease;
+}
+.container:hover {
+  transform: translateY(-5px);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #4a148c;
+  font-size: 1.4rem;
+}
+
+/* Form Elements */
+form {
+  margin-top: 15px;
+}
+
+form p {
+  margin: 10px 0;
+  font-weight: 500;
+  color: #333;
+}
+
+form input,
+form select,
+form button {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+form input {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  transition: border 0.3s ease;
+}
+form input:focus {
+  border: 1px solid #7b1fa2;
+}
+
+/* Dropdown Section */
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0;
+  gap: 10px;
+}
+
+.dropdown i {
+  font-size: 1.6rem;
+  color: #7b1fa2;
+  margin: 0 8px;
+}
+
+/* Currency Select Container */
+.select-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  flex: 1;
+  min-width: 120px;
+}
+
+.select-container img {
+  width: 28px;
+  height: 20px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.select-container select {
+  font-size: 15px;
+  background: transparent;
+  cursor: pointer;
+  flex: 1;
+}
+
+/* Conversion Message */
+.msg {
+  text-align: center;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #333;
+  padding: 10px;
+  background: #f0f0f0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+/* Button */
+form button {
+  height: 42px;
+  background: linear-gradient(135deg, #7b1fa2, #9c27b0);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+form button:hover {
+  background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+  transform: scale(1.02);
+}
+
+/* 📱 Responsive */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  .dropdown {
+    gap: 5px; /* thoda spacing kam */
+  }
+
+  .dropdown i {
+    font-size: 1.4rem;
+    margin: 0 4px;
+  }
+
+  .select-container {
+    min-width: 100px;
+    padding: 4px;
+  }
+
+  .msg {
+    font-size: 0.85rem;
+  }
+}
